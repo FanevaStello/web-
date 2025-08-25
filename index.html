@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Se connecter</title>
+</head>
+<body>
+    
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Login Form -->
+  <div class="login-container" id="loginBox">
+    <h2>Connexion</h2>
+    <form>
+      <div class="input-group">
+        <input type="text" placeholder="Nom d'utilisateur" required>
+      </div>
+      <div class="input-group">
+        <input type="password" placeholder="Mot de passe" required>
+      </div>
+      <button class="btn-login" type="submit">Se connecter</button>
+      <div class="extra">
+        <a href="#">Mot de passe oublié ?</a>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    // Attendre que la page charge
+    window.addEventListener("load", () => {
+      const loader = document.getElementById("loader");
+      const loginBox = document.getElementById("loginBox");
+
+      setTimeout(() => {
+        loader.style.display = "none";
+        loginBox.classList.add("show");
+      }, 2000); // 2 secondes de loading
+    });
+  </script>
+</body>
+</html>
